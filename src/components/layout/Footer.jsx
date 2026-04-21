@@ -16,7 +16,7 @@ function Footer() {
           </h3>
           <p className="text-white/50 text-sm leading-relaxed mb-4">
             Premium truck & trailer components manufactured in India.
-            Supplying fleet operators and dealers across the country since 2006.
+            Supplying fleet operators and dealers across the country since 1999.
           </p>
           <button
             onClick={() => window.open("https://wa.me/918448100177?text=Hi, I need truck parts", "_blank")}
@@ -57,7 +57,7 @@ function Footer() {
           </h4>
           <div className="flex flex-col gap-3">
             {[
-              { icon: <MapPin size={15}/>,  text: "Mundka Delhi 110041" },
+              { icon: <MapPin size={15}/>,  text: "Mundka Industrial Area Delhi 110041" },
               { icon: <Phone size={15}/>,   text: "+91 8448100177" },
               { icon: <Mail size={15}/>,    text: "sales@princeautoparts.in" },
             ].map((item, i) => (

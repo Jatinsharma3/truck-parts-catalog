@@ -12,7 +12,7 @@ const About = () => {
 
         {/* ✅ CENTERED TEXT */}
         <p className="text-white/70 text-lg text-center max-w-2xl mx-auto">
-          Delivering durable truck components with trust since 2006
+          Delivering durable truck & trailer spare parts with trust since 1999
         </p>
       </div>
 
@@ -29,7 +29,7 @@ const About = () => {
 
             <p className="text-gray-600">
               <strong>Prince Auto Parts</strong> has been serving the automobile
-              industry since <strong>2006</strong>.
+              industry since <strong>1999</strong>.
             </p>
 
             <p className="text-gray-600">
@@ -51,9 +51,9 @@ const About = () => {
         {/* 📊 STATS */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
           {[
-            { value: "2006", label: "Established" },
+            { value: "1999", label: "Established" },
             { value: "25+", label: "Workers" },
-            { value: "1000+", label: "Products" },
+            { value: "250+", label: "Products" },
             { value: "100%", label: "Satisfaction" },
           ].map((item, i) => (
             <div key={i} className="bg-white p-5 rounded-xl shadow-sm text-center">

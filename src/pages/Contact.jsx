@@ -8,7 +8,7 @@ const Contact = () => {
       <div>
         <h1 className="text-3xl font-bold text-steel">Contact Us</h1>
         <p className="text-gray-500 mt-2">
-          Get in touch for truck parts inquiries or support
+          Get in touch for truck & trailer parts inquiries or support
         </p>
       </div>
 
@@ -23,7 +23,7 @@ const Contact = () => {
               📍 Address
             </h2>
             <p className="text-gray-600">
-              Prince Auto Parts, Mundka,<br />
+              Prince Auto Parts, Mundka Industrial Area-110041,<br />
               Delhi, India
             </p>
           </div>
